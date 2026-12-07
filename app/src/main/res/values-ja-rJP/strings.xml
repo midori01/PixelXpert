@@ -6,10 +6,10 @@
     <string name="google_settings_design_summary">Rounded search bar and colourful icons</string>
     <string name="xposed_desc">Google Pixelのみカスタマイズ可能</string>
     <string name="volume_tile_title">メディアの音量</string>
-    <string name="caffeine_tile_title">Caffeine</string>
-    <string name="high_brightness_flashlight_tile_title">High Brightness Flashlight</string>
-    <string name="enable_high_brightness_flashlight_title">High Brightness Flashlight</string>
-    <string name="enable_high_brightness_flashlight_summary">Utilizes camera to reach higher brightness than what the system allows. Uses more power!</string>
+    <string name="caffeine_tile_title">カフェイン</string>
+    <string name="high_brightness_flashlight_tile_title">高輝度フラッシュライト</string>
+    <string name="enable_high_brightness_flashlight_title">高輝度フラッシュライト</string>
+    <string name="enable_high_brightness_flashlight_summary">カメラを利用してシステム制限以上の明るさで点灯します（バッテリー消費が増加します）</string>
     <string name="app_switch_tile_title">アプリプロファイルを切り替える</string>
     <string name="hide_default">隠す (既定)</string>
     <string name="percent_of_default_size">% 大きくする</string>
@@ -441,7 +441,7 @@
     <string name="menu_updates">アプリのアップデート</string>
     <string name="monitoring_category_title">モニタリングのオプション</string>
     <string name="netstat_header">ネットワーク統計の設定</string>
-    <string name="string_formatter_manual_body_v3">In addition to the normal text, dynamic variables are also available, like Date, Data usage and Temperature:\n\n$G\&lt;format\&gt; : Gregorian date, based on format*\n$P&lt;format&gt; : Persian date, based on format*\n$Nrx : Total Downloads in specified period ** ***\n$Ntx: Total Uploads in specified period ** ***\n$Nall : Total Traffic in specified period ** ***\n$Nssid : WiFi SSID name (if applicable)\n\n$T\&lt;format\&gt;[interval] : Temperature; \nformat can be b (for battery), c (for CPU), g (for GPU) and s (for skin) \nLastly, there is OPTIONAL number of update interval in seconds (default: 60 seconds)\n\n*for format documentation, search for \"Java Date Format\"\n**You can specify the statistics period in PixelXpert-Next/Status bar/Network statistics settings\n***If you replace $N with $Nc you will get with mobile data statistics (e.g. $Ncrx instead of Nrx)</string>
+    <string name="string_formatter_manual_body_v3">In addition to the normal text, dynamic variables are also available, like Date, Data usage and Temperature:\n\n$G\&lt;format\&gt; : Gregorian date, based on format*\n$P&lt;format&gt; : Persian date, based on format*\n$Nrx : Total Downloads in specified period ** ***\n$Ntx: Total Uploads in specified period ** ***\n$Nall : Total Traffic in specified period ** ***\n$Nssid : WiFi SSID name (if applicable)\n\n$T\&lt;format\&gt;[interval] : Temperature; \nformat can be b (for battery), c (for CPU), g (for GPU) and s (for skin) \nLastly, there is OPTIONAL number of update interval in seconds (default: 60 seconds)\n\n*for format documentation, search for \"Java Date Format\"\n**You can specify the statistics period in Pixel Xpert/Status bar/Network statistics settings\n***If you replace $N with $Nc you will get with mobile data statistics (e.g. $Ncrx instead of Nrx)</string>
     <string name="update_channel_name">アップデート</string>
     <string name="download_channel_name">ダウンロード</string>
     <string name="assets_download_title">ファイルをダウンロード中</string>
